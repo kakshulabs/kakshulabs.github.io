@@ -4,55 +4,152 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Support — Kakshu Labs</title>
+  <meta name="description" content="Get help with any Kakshu Labs Android or iOS app. Email support@kakshulabs.com." />
+  <link rel="canonical" href="https://kakshulabs.com/support/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kakshu Labs" />
+  <meta property="og:title" content="Support — Kakshu Labs" />
+  <meta property="og:url" content="https://kakshulabs.com/support/" />
+  <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#111210" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <header>
-    <div class="container nav">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ SITE HEADER (identical on every page; only aria-current changes) ============ -->
+  <header class="site-header">
+    <div class="container site-header__inner">
       <a class="brand" href="/">
-        <span class="brand-mark">K</span>
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mark-bg" width="32" height="32" rx="9"/><circle class="mark-ring" cx="16" cy="16" r="7.5"/><circle class="mark-dot" cx="21.75" cy="11.18" r="2.6"/></svg>
         <span>Kakshu Labs</span>
       </a>
-      <nav class="nav-links">
-        <a href="/#apps">Apps</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/support/">Support</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul role="list">
+          <li><a href="/#apps">Apps</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/support/" aria-current="page">Support</a></li>
+          <li><a href="https://github.com/kakshulabs" target="_blank" rel="noopener">GitHub<svg class="icon-ext" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <article class="prose">
-      <h1>Kakshu Labs Support</h1>
-      <p class="meta">We're here to help with any Kakshu Labs Android or iOS app.</p>
+  <main id="main" tabindex="-1">
+    <header class="page-head has-dots">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol role="list">
+            <li><a href="/">Home</a></li>
+            <li><span aria-current="page">Support</span></li>
+          </ol>
+        </nav>
+        <h1 class="page-head__title">Kakshu Labs Support</h1>
+        <p class="page-head__lede">We're here to help with any Kakshu Labs Android or iOS app.</p>
+      </div>
+    </header>
 
-      <h2>Email Support</h2>
-      <p>
-        For bug reports, feature requests, account questions, or feedback, email us at:
-        <br />
-        <strong><a href="mailto:support@kakshulabs.com">support@kakshulabs.com</a></strong>
-      </p>
+    <section class="section" aria-label="Contact channels">
+      <div class="container">
+        <div class="auto-grid auto-grid--fit" style="--grid-min: 20rem">
+          <article class="contact-card" aria-labelledby="email-support">
+            <p class="eyebrow">Email</p>
+            <h2 id="email-support">Email Support</h2>
+            <p>For bug reports, feature requests, account questions, or feedback, email us at:</p>
+            <a class="contact-card__link" href="mailto:support@kakshulabs.com">support@kakshulabs.com</a>
+          </article>
+          <article class="contact-card" aria-labelledby="open-source">
+            <p class="eyebrow">GitHub</p>
+            <h2 id="open-source">Open-Source &amp; Releases</h2>
+            <p>You can also follow our public repositories and releases on GitHub:</p>
+            <a class="contact-card__link" href="https://github.com/kakshulabs" target="_blank" rel="noopener">github.com/kakshulabs<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <h2>Open-Source &amp; Releases</h2>
-      <p>
-        You can also follow our public repositories and releases on GitHub:
-        <br />
-        <a href="https://github.com/kakshulabs" target="_blank" rel="noopener">github.com/kakshulabs</a>
-      </p>
+    <section class="section" aria-labelledby="bug-report">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Before you write</p>
+          <h2 id="bug-report">What to Include in a Bug Report</h2>
+        </header>
+        <ol class="steps constrain" role="list">
+          <li>App name and version (shown in the app header)</li>
+          <li>Device model and Android / iOS version</li>
+          <li>Steps to reproduce the issue (and a screenshot if helpful)</li>
+        </ol>
+      </div>
+    </section>
 
-      <h2>What to Include in a Bug Report</h2>
-      <ul>
-        <li>App name and version (shown in the app header)</li>
-        <li>Device model and Android / iOS version</li>
-        <li>Steps to reproduce the issue (and a screenshot if helpful)</li>
-      </ul>
-    </article>
+    <section class="section" aria-labelledby="by-app">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">By app</p>
+          <h2 id="by-app">Support for each app</h2>
+          <p>Write to us with the app name already in the subject line, or read its privacy policy.</p>
+        </header>
+        <ul class="index-list constrain" role="list" style="--constrain: 52rem">
+          <!--
+            ─── HOW TO ADD AN APP ROW ──────────────────────────────────────────
+            Copy the <li> below and change the app name, platform, the mailto
+            subject (URL-encoded, e.g. My%20App%20Support) and the privacy href.
+            Keep rows in the same order as the homepage catalogue.
+            ─────────────────────────────────────────────────────────────────── -->
+          <li>
+            <div class="index-item">
+              <span class="index-item__title">Document 1 Tap</span>
+              <span class="index-item__meta">Android</span>
+              <span class="index-item__actions">
+                <a href="mailto:support@kakshulabs.com?subject=Document%201%20Tap%20Support">Email support<span class="visually-hidden"> for Document 1 Tap</span></a>
+                <a href="/privacy/document-1-tap/">Privacy policy<span class="visually-hidden"> for Document 1 Tap</span></a>
+              </span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div class="container footer-row">
-      <span>© 2026 Kakshu Labs</span>
-      <span><a href="/">Home</a> · <a href="/privacy/">Privacy Policy</a></span>
+  <!-- ============ SITE FOOTER (identical on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__about">
+          <a class="brand" href="/">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mark-bg" width="32" height="32" rx="9"/><circle class="mark-ring" cx="16" cy="16" r="7.5"/><circle class="mark-dot" cx="21.75" cy="11.18" r="2.6"/></svg>
+            <span>Kakshu Labs</span>
+          </a>
+          <p>Lightweight, privacy-first utilities and mobile tools for Android and iOS.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <div class="footer-col">
+            <p class="footer-col__title">Studio</p>
+            <ul role="list">
+              <li><a href="/#apps">Apps</a></li>
+              <li><a href="https://github.com/kakshulabs" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col__title">Legal</p>
+            <ul role="list">
+              <li><a href="/privacy/">Privacy policies</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col__title">Help</p>
+            <ul role="list">
+              <li><a href="/support/">Support</a></li>
+              <li><a href="mailto:support@kakshulabs.com">support@kakshulabs.com</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="site-footer__base">
+        <p>© 2026 Kakshu Labs. All rights reserved.</p>
+        <p class="mono">kakshulabs.com</p>
+      </div>
     </div>
   </footer>
 </body>
