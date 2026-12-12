@@ -4,67 +4,103 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Kakshu Labs</title>
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div class="container nav">
-      <a class="brand" href="/">
-        <span class="brand-mark">K</span>
-        <span>Kakshu Labs</span>
-      </a>
-      <nav class="nav-links">
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="/mark.svg" width="38" height="38" alt="">Kakshu Labs</a>
+      <nav aria-label="Primary">
         <a href="/#apps">Apps</a>
-        <a href="/privacy/">Privacy</a>
+        <a href="/privacy/" aria-current="page">Privacy</a>
         <a href="/support/">Support</a>
+        <a class="github" href="https://github.com/kakshulabs">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <article class="prose">
-      <h1>Privacy Policy</h1>
-      <p class="meta">Effective Date: December 2026 · Kakshu Labs</p>
+  <main id="main" tabindex="-1">
+    <div class="wrap inner">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> / <span aria-current="page">Privacy</span>
+      </nav>
+      <article class="prose">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: December 2026 · Kakshu Labs</p>
 
-      <p>
-        Kakshu Labs ("we", "our", or "us") builds mobile applications for Android and iOS with privacy as a core principle. This Privacy Policy describes how our applications handle user information.
-      </p>
+        <p>
+          Kakshu Labs ("we", "our", or "us") builds mobile applications for Android and iOS with privacy as a core principle. This Privacy Policy describes how our applications handle user information.
+        </p>
 
-      <h2>1. Data Collection</h2>
-      <p>
-        Unless explicitly stated in an app-specific privacy policy, Kakshu Labs apps are designed to work locally on your device. We do not collect, sell, rent, or trade your personal information to third parties.
-      </p>
+        <h2>1. Data Collection</h2>
+        <p>
+          Unless explicitly stated in an app-specific privacy policy, Kakshu Labs apps are designed to work locally on your device. We do not collect, sell, rent, or trade your personal information to third parties.
+        </p>
 
-      <h2>2. Local Storage</h2>
-      <p>
-        App preferences, settings, and user-created configurations are stored locally on your device using standard operating system storage mechanisms (such as Android SharedPreferences or iOS UserDefaults). Uninstalling an app removes this local data.
-      </p>
+        <h2>2. Local Storage</h2>
+        <p>
+          App preferences, settings, and user-created configurations are stored locally on your device using standard operating system storage mechanisms (such as Android SharedPreferences or iOS UserDefaults). Uninstalling an app removes this local data.
+        </p>
 
-      <h2>3. App-Specific Policies</h2>
-      <p>
-        Dedicated privacy policies for each Kakshu Labs app:
-      </p>
-      <ul>
-        <li><a href="/privacy/document-1-tap/">Document 1 Tap — Privacy Policy</a></li>
-      </ul>
+        <h2>3. App-Specific Policies</h2>
+        <p>
+          Dedicated privacy policies for each Kakshu Labs app:
+        </p>
+        <div class="grid">
+          <article class="card">
+            <div class="identity">
+              <img src="/vault.svg" alt="" width="60" height="60">
+              <div>
+                <h3>Document 1 Tap</h3>
+                <p>Document vault</p>
+              </div>
+              <span class="badge">Android</span>
+            </div>
+            <div class="actions">
+              <a href="/privacy/document-1-tap/" aria-label="Document 1 Tap privacy policy">Privacy Policy <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <!-- Copy this article for each new app. Replace all placeholders, including paths and accessible labels.
+          <article class="card">
+            <div class="identity">
+              <img src="/app-icon.svg" alt="" width="60" height="60">
+              <div>
+                <h3>App name</h3>
+                <p>Category</p>
+              </div>
+              <span class="badge">Platform</span>
+            </div>
+            <div class="actions">
+              <a href="/privacy/app-slug/" aria-label="App name privacy policy">Privacy Policy <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          -->
+        </div>
 
-      <h2>4. Third-Party Services</h2>
-      <p>
-        If a specific Kakshu Labs app uses platform services (such as crash diagnostics, cloud sync, or in-app purchases via Google Play or Apple App Store), those services will be clearly disclosed in that app's dedicated privacy policy.
-      </p>
+        <h2>4. Third-Party Services</h2>
+        <p>
+          If a specific Kakshu Labs app uses platform services (such as crash diagnostics, cloud sync, or in-app purchases via Google Play or Apple App Store), those services will be clearly disclosed in that app's dedicated privacy policy.
+        </p>
 
-      <h2>5. Contact Us</h2>
-      <p>
-        If you have any questions about this Privacy Policy or your data, contact us at
-        <a href="mailto:support@kakshulabs.com">support@kakshulabs.com</a>.
-      </p>
-    </article>
+        <h2>5. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or your data, contact us at
+          <a href="mailto:support@kakshulabs.com">support@kakshulabs.com</a>.
+        </p>
+      </article>
+    </div>
   </main>
 
   <footer>
-    <div class="container footer-row">
-      <span>© 2026 Kakshu Labs</span>
-      <span><a href="/">Home</a> · <a href="/support/">Support</a></span>
+    <div class="wrap bar">
+      <small>© 2026 Kakshu Labs. All rights reserved.</small>
+      <nav aria-label="Footer">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:support@kakshulabs.com">support@kakshulabs.com</a>
+      </nav>
     </div>
   </footer>
 </body>

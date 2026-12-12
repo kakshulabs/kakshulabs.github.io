@@ -5,65 +5,91 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kakshu Labs — Mobile Apps &amp; Utilities</title>
   <meta name="description" content="Kakshu Labs builds fast, thoughtful Android and iOS apps focused on ergonomics, utility, and clean design." />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div class="container nav">
-      <a class="brand" href="/">
-        <span class="brand-mark">K</span>
-        <span>Kakshu Labs</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#apps">Apps</a>
+    <div class="wrap bar">
+      <a class="brand" aria-current="page" href="/"><img src="/mark.svg" width="38" height="38" alt="">Kakshu Labs</a>
+      <nav aria-label="Primary">
+        <a href="/#apps">Apps</a>
         <a href="/privacy/">Privacy</a>
         <a href="/support/">Support</a>
-        <a href="https://github.com/kakshulabs" target="_blank" rel="noopener">GitHub</a>
+        <a class="github" href="https://github.com/kakshulabs">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main" tabindex="-1">
     <section class="hero">
-      <div class="pill">● Android &amp; iOS App Studio</div>
-      <h1>Focused mobile apps,<br />built for real everyday use.</h1>
-      <p class="subtitle">
-        Kakshu Labs designs lightweight, privacy-first utilities and mobile tools for Android and iOS — engineered for speed, ergonomics, and zero bloat.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#apps">Explore Apps</a>
-        <a class="btn btn-ghost" href="/support/">Contact Support</a>
+      <div class="wrap">
+        <p class="eyebrow">Independent app studio</p>
+        <h1>Simple apps.<br><em>Privacy first.</em></h1>
+        <p class="lead">Kakshu Labs builds fast, lightweight tools for everyday life on Android and iOS.</p>
+        <div class="buttons">
+          <a class="button" href="#apps">Explore apps <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="/support/">Get support</a>
+        </div>
       </div>
     </section>
 
-    <section id="apps" class="section">
-      <div class="section-label">Apps</div>
-      <div class="grid">
-        <article class="card">
-          <div class="card-header">
-            <h3>Document 1 Tap</h3>
-            <span class="badge badge-soon">Android</span>
-          </div>
-          <p>
-            Offline, encrypted document vault for IDs, cards, and PDFs — protected by biometrics and PIN with zero cloud tracking.
-          </p>
-          <div class="card-links">
-            <a href="/privacy/document-1-tap/">Privacy Policy →</a>
-            <a href="mailto:support@kakshulabs.com?subject=Document%201%20Tap%20Support">Support →</a>
-          </div>
-        </article>
-      </div>
+    <section class="wrap apps" id="apps">
+      <h2>Our apps</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="identity">
+              <img src="/vault.svg" alt="" width="60" height="60">
+              <div>
+                <h3>Document 1 Tap</h3>
+                <p>Document vault</p>
+              </div>
+              <span class="badge">Android</span>
+            </div>
+            <p>An offline, encrypted vault for IDs, cards, and PDFs. Unlock with biometrics or a PIN. No cloud tracking.</p>
+            <ul class="tags" aria-label="Features">
+              <li>Offline</li>
+              <li>Encrypted</li>
+            </ul>
+            <div class="actions">
+              <a href="/privacy/document-1-tap/" aria-label="Document 1 Tap privacy policy">Privacy Policy <span aria-hidden="true">→</span></a>
+              <a href="mailto:support@kakshulabs.com?subject=Document%201%20Tap%20Support">Support <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <!-- Copy this article for each new app. Replace all placeholders, including paths and accessible labels.
+          <article class="card">
+            <div class="identity">
+              <img src="/app-icon.svg" alt="" width="60" height="60">
+              <div>
+                <h3>App name</h3>
+                <p>Category</p>
+              </div>
+              <span class="badge">Platform</span>
+            </div>
+            <p>Short description</p>
+            <ul class="tags" aria-label="Features">
+              <li>Feature</li>
+              <li>Feature</li>
+            </ul>
+            <div class="actions">
+              <a href="/privacy/app-slug/" aria-label="App name privacy policy">Privacy Policy <span aria-hidden="true">→</span></a>
+              <a href="mailto:support@kakshulabs.com?subject=App%20name%20Support">Support <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          -->
+        </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-row">
-      <span>© 2026 Kakshu Labs. All rights reserved.</span>
-      <span>
-        <a href="/privacy/">Privacy Policy</a> ·
-        <a href="/support/">Support</a> ·
+    <div class="wrap bar">
+      <small>© 2026 Kakshu Labs. All rights reserved.</small>
+      <nav aria-label="Footer">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/support/">Support</a>
         <a href="mailto:support@kakshulabs.com">support@kakshulabs.com</a>
-      </span>
+      </nav>
     </div>
   </footer>
 </body>
